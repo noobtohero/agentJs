@@ -25,7 +25,7 @@ npm run start
 ```
 
 ## วิธีใช้งาน
-- ตั้งค่า API-KEY ในไฟล์ `.env.local` จากนั้นเรียก `npm run start` เพื่อเริ่มเอเจนต์ในโหมดทดสอบ
+- ตั้งค่า API-KEY ในไฟล์ `.env` จากนั้นเรียก `npm run start` เพื่อเริ่มเอเจนต์ในโหมดทดสอบ
 - ตั้งค่า API-KEY ในไฟล์ `.env` จากนั้นเรียก `npm run serve` เพื่อ deploy บน shared host
 
 ## การมีส่วนร่วม
