@@ -1,0 +1,15 @@
+{
+  "name": "my-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "local": "node --env-file=.env.local index.js --mode local",
+    "dev": "node --watch --env-file=.env.local index.js --mode local",
+    "serve": "node --env-file=.env index.js --mode serve",
+    "serve:dev": "node --watch --env-file=.env index.js --mode serve"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "node-telegram-bot-api": "^0.67.0"
+  }
+}
