@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "local": "node --env-file=.env.local index.js --mode local",
-    "dev": "node --watch --env-file=.env.local index.js --mode local",
+    "local": "node --env-file=.env index.js --mode local",
+    "dev": "node --watch --env-file=.env index.js --mode local",
     "serve": "node --env-file=.env index.js --mode serve",
     "serve:dev": "node --watch --env-file=.env index.js --mode serve",
     "start": "npm run local"
